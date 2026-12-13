@@ -66,3 +66,4 @@ No. Split toning targets highlights and shadows separately, so you can warm the 
 Magic Bullet Mojo II is a product of Red Giant, now part of Maxon. All trademarks belong to their respective owners. This page is an unofficial quick-start reference and is not affiliated with or endorsed by the vendor.
 
 <!-- m:6bacf378c7 -->
+
